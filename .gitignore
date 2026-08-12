@@ -1,0 +1,17 @@
+# Ignore raw data files and archives (too large for GitHub)
+*.xlsx
+*.zip
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE and OS files
+.vscode/
+.DS_Store
